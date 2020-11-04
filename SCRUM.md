@@ -26,9 +26,12 @@ The team was able to start the server and connect it to a localhost at this poin
 ## Sprint 3
 The usual Monday meeting went and the different teams again made various tasks and divided them for each member and write the tasks in ClickUp.
 The group tries to connect the server and client to make sure that a connection can be established and that data can be sent and received between the clients, fortunately this worked. 
-lobby was made where it was possible to write "ready" in the terminal to start the game. The player automatically join the Lobby when they connect to the localhost.
+
+lobby was made where it was possible to write "ready" in the terminal to start the game. The player automatically join the Lobby when they connect to the localhost. XXXXXXXXXXXXXXXXXXX
 
 ## Sprint 4
 After the Monday SCRUM meeting the server team needed to corporate a lot more with the client team in order to understand what information from the client should be send to the server. The goal for this sprint was to make a serversender and get the information needed from the client side to the server, and the back from the server to the client. The communication was very important since in the earlier sprint the server team tried to send some information from the client but after using a long time implementing that the server team got told that the information sent to the server wasn't code the client used. So more communication between server and client - on what code was the actual code used - was needed. this improved a lot and the server team was able to send the needed information back and forth.
 
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXx
 
