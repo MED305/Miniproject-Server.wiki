@@ -6,7 +6,7 @@ The group talks about what kind of game we want to make for the mini project, th
 The group started brainstorming again to figure out what components was needed in the game and how it should function. A overall UML and use case diagram was made for the game in order to get an understanding and outline of how to handle the project and how the game should be in the end as well as get an overview of the development.
 The group then decided who should work on what and then again made some initial UML diagrams for both the server and client. 
 
-ClickUp was used to manage the different sprints. The reason for using ClickUp and not GitHub Projects was that the group uses ClickUp for the semester project as well and it makes it mor manageable to use the same project tool. 
+ClickUp was used to manage the different sprints. The reason for using ClickUp and not GitHub Projects was that the group uses ClickUp for the semester project as well and it makes it more manageable to use the same project tool. 
 
 ## Sprint 1
 The first day of the the first sprint the server team talks about the different goals for the sprint and overall how the server should work. Since the team didn't know anything about servers yet (haven't had the lecture yet) it was decided to use the first couple of days to get knowledge on how a server works. 
@@ -18,10 +18,10 @@ The group also had smaller morning meetings every morning to discuss what each p
 The Server team also had separate meetings to talk about how it goes and if anyone have any issues. 
 
 ## Sprint 2
+In the second sprint we had the usual SCRUM meeting Monday morning with the whole group and after that the server team had a separate meeting.
+All the tasks from the first sprint was finished but the team encountered one problem: two of the people on the team had worked on almost the same things on the server. This resulted in the team doing double work and wasting some time. Both tasks worked as it should do but the team chose to keep the code that was the most simple. The reason for this happening was supposedly because of lack of communication about the specifik tasks. And also because one of the team members started implementing the read, write and send function before the lecture on server and the other team member implemented the same thing but after the lecture. Therefore the code for the same thing was made very differently and it could be hard to distinguish if it was the same thing or not.
+After the team figured this out the communication became aa lot better and more thorough.
 
-
-
-changed the server
 ## Sprint 3
 
 ## Sprint 4
