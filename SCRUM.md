@@ -20,7 +20,8 @@ The Server team also had separate meetings to talk about how it goes and if anyo
 ## Sprint 2
 In the second sprint we had the usual SCRUM meeting Monday morning with the whole group and after that the server team had a separate meeting.
 All the tasks from the first sprint was finished but the team encountered one problem: two of the people on the team had worked on almost the same things on the server. This resulted in the team doing double work and wasting some time. Both tasks worked as it should do but the team chose to keep the code that was the most simple. The reason for this happening was supposedly because of lack of communication about the specifik tasks. And also because one of the team members started implementing the read, write and send function before the lecture on server and the other team member implemented the same thing but after the lecture. Therefore the code for the same thing was made very differently and it could be hard to distinguish if it was the same thing or not.
-After the team figured this out the communication became aa lot better and more thorough.
+After the team figured this out the communication became a lot better and more thorough.
+The team was able to start the server and connect it to a localhost at this point. The team also tried to send some numbers through which worked as well.
 
 ## Sprint 3
 
