@@ -26,12 +26,16 @@ The team was able to start the server and connect it to a localhost at this poin
 ## Sprint 3
 The usual Monday meeting went and the different teams again made various tasks and divided them for each member and write the tasks in ClickUp.
 The group tries to connect the server and client to make sure that a connection can be established and that data can be sent and received between the clients, fortunately this worked. 
+A ConSocket and Lobby for the server was made by the server team, but on the client side of the implementation. Therefore two of the server teams worked some time on the client as well. The Lobby made it possible to write "ready" in the terminal to start the game. The player automatically join the Lobby when they connect to the localhost, it then tells the player that they are connected.
+Sometimes the server team feels like there are more stepbacks than progress since some of the members have implemented a lot of code but because the team always learn something new the team find better ways to implement the different tasks. Therefore it felt like a lot of code was written and then deleted and replaced after some time. Because some problems occurred, one team member had to fix it by re-uploading the all the code to GitHub and therefore has a much higher contribution with both adding and deleting code compared to the other team members on GitHub. The team also discovered that way less complications occurred when the team worked together on only one computer instead of writing code on three different computers. 
 
-lobby was made where it was possible to write "ready" in the terminal to start the game. The player automatically join the Lobby when they connect to the localhost. XXXXXXXXXXXXXXXXXXX
 
 ## Sprint 4
-After the Monday SCRUM meeting the server team needed to corporate a lot more with the client team in order to understand what information from the client should be send to the server. The goal for this sprint was to make a serversender and get the information needed from the client side to the server, and the back from the server to the client. The communication was very important since in the earlier sprint the server team tried to send some information from the client but after using a long time implementing that the server team got told that the information sent to the server wasn't code the client used. So more communication between server and client - on what code was the actual code used - was needed. this improved a lot and the server team was able to send the needed information back and forth.
+After the Monday SCRUM meeting the server team needed to corporate a lot more with the client team in order to understand what information from the client should be send to the server. The goal for this sprint was to make a serversender and get the information needed from the client side to the server, and the back from the server to the client. The communication was very important since in the earlier sprint the server team tried to send some information from the client but after using a long time implementing that the server team got told that the information sent to the server wasn't code the client used. So more communication between server and client - on what code was the actual code used - was needed. This improved a lot and the server team was able to send the needed information back and forth.
+The group finalized the server and ConSocket on client as well as the wiki page for the server.
+The group can now hand in the project and the group did a final SCRUM melding for the project to talk about the overall process and the result.
 
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXx
-
+## SCRUM Retrospective
+The group did all they could to finalise the game. The project works as it is supposed to but the group didn't completely meet their own 
+expectations for the game since the desired game result was set too high by the group at the beginning of the project. But the group is satisfied with their work and the current version of the game.
