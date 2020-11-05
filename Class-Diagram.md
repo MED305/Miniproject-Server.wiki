@@ -1,5 +1,1 @@
-
-***
-insæt diagram her
-
-***
+Class diagram: https://imgur.com/a/Bk761GJ
