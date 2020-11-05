@@ -1,1 +1,1 @@
-Tilføj Sequence diagram her
+Sequence diagram: https://imgur.com/a/T8yAEfI
